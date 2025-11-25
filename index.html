@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>XPath Practice Page</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 900px; margin: 20px auto; }
+        .question { background: #f0f8ff; padding: 10px; border-left: 4px solid #0077cc; margin: 25px 0 10px 0; }
+        .label { font-weight: bold; }
+        answer { display: block; padding: 5px 0; color: #333; }
+    </style>
+</head>
+<body>
+
+<h1>XPath Practice Page</h1>
+<p>This page contains the HTML structure needed for the 9 XPath exercises.</p>
+
+<hr>
+
+<!-- =============================================================== -->
+<!-- QUESTION 1 -->
+<div class="question">
+    <strong>Question 1:</strong> Get this text by starting at the text “Go”.
+</div>
+
+<div>
+    Go and find this XPath answer!
+    <answer>Answer for Question 1</answer>
+</div>
+
+<!-- =============================================================== -->
+<!-- QUESTION 2 -->
+<div class="question">
+    <strong>Question 2:</strong> Get this text by starting at the class that starts with <code>q_</code>.
+</div>
+
+<div>
+    <div class="q_example">Example class</div>
+    <answer>Answer for Question 2</answer>
+</div>
+
+<!-- =============================================================== -->
+<!-- QUESTION 3 -->
+<div class="question">
+    <strong>Question 3:</strong> Get this text by using the class <code>questions</code>.
+</div>
+
+<div class="questions">
+    Answer for Question 3
+</div>
+
+<!-- =============================================================== -->
+<!-- QUESTION 4 -->
+<div class="question">
+    <strong>Question 4:</strong> Get this text starting from a class containing “hook”.
+</div>
+
+<div class="myhook-sample">
+    Answer for Question 4
+</div>
+
+<!-- =============================================================== -->
+<!-- QUESTION 5 -->
+<div class="question">
+    <strong>Question 5:</strong> Get this text via the attribute <code>data-practice</code>.
+</div>
+
+<div data-practice="demo">
+    Answer for Question 5
+</div>
+
+<!-- =============================================================== -->
+<!-- QUESTION 6 -->
+<div class="question">
+    <strong>Question 6:</strong> Reference the id <code>question</code>.
+</div>
+
+<div id="question">
+    Answer for Question 6
+</div>
+
+<!-- =============================================================== -->
+<!-- QUESTION 7 -->
+<div class="question">
+    <strong>Question 7:</strong> Get the last <code>div</code> inside a <code>.section</code>.
+</div>
+
+<div class="section">
+    <div>First div in section</div>
+    <div>Middle div in section</div>
+    <div>Answer for Question 7 (last div)</div>
+</div>
+
+<!-- =============================================================== -->
+<!-- QUESTION 8 -->
+<div class="question">
+    <strong>Question 8:</strong> Get the bullet items inside the <code>ul.results</code>.
+</div>
+
+<ul class="results">
+    <li><span><answer>Answer 8.1</answer></span></li>
+    <li><span><answer>Answer 8.2</answer></span></li>
+    <li><span><answer>Answer 8.3</answer></span></li>
+</ul>
+
+<!-- =============================================================== -->
+<!-- QUESTION 9 -->
+<div class="question">
+    <strong>Question 9:</strong> Get this text by referencing a link in the div with id <code>fun</code>.
+</div>
+
+<div id="fun">
+    <a href="https://example.com">Answer for Question 9</a>
+</div>
+
+<hr>
+
+<p>Good luck practicing XPath!</p>
+
+</body>
+</html>
