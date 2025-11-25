@@ -2,120 +2,105 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>XPath Practice Page</title>
+    <title>XPath Practice (Lively Version)</title>
     <style>
         body { font-family: Arial, sans-serif; max-width: 900px; margin: 20px auto; }
         .question { background: #f0f8ff; padding: 10px; border-left: 4px solid #0077cc; margin: 25px 0 10px 0; }
-        .label { font-weight: bold; }
-        answer { display: block; padding: 5px 0; color: #333; }
+        answer { display: block; padding: 5px 0; color: #333; font-style: italic; }
     </style>
 </head>
 <body>
 
-<h1>XPath Practice Page</h1>
-<p>This page contains the HTML structure needed for the 9 XPath exercises.</p>
+<h1>XPath Practice Page – Lively Version</h1>
+<p>Each section below is styled to match your R XPath queries, but with more natural, story-like text.</p>
 
 <hr>
 
 <!-- =============================================================== -->
-<!-- QUESTION 1 -->
-<div class="question">
-    <strong>Question 1:</strong> Get this text by starting at the text “Go”.
-</div>
+<!-- Question 1 -->
+<div class="question"><strong>Question 1:</strong> Start at the text “Go” and find the related answer.</div>
 
 <div>
-    Go and find this XPath answer!
-    <answer>Answer for Question 1</answer>
+    <div>Go forward and discover a hidden treasure in the text below!</div>
+    <answer>You found it — the treasure chest contains ancient knowledge.</answer>
 </div>
 
 <!-- =============================================================== -->
-<!-- QUESTION 2 -->
-<div class="question">
-    <strong>Question 2:</strong> Get this text by starting at the class that starts with <code>q_</code>.
-</div>
+<!-- Question 2 -->
+<div class="question"><strong>Question 2:</strong> Start at a class beginning with <code>q_</code>, climb two levels up, then find the answer.</div>
 
 <div>
-    <div class="q_example">Example class</div>
-    <answer>Answer for Question 2</answer>
+    <div>
+        <div class="q_mysterious">This mysterious clue is where your journey begins…</div>
+    </div>
+    <answer>A secret door opens, revealing a glowing message carved into stone.</answer>
 </div>
 
 <!-- =============================================================== -->
-<!-- QUESTION 3 -->
-<div class="question">
-    <strong>Question 3:</strong> Get this text by using the class <code>questions</code>.
-</div>
+<!-- Question 3 -->
+<div class="question"><strong>Question 3:</strong> Extract the text inside the element with class <code>questions</code>.</div>
 
 <div class="questions">
-    Answer for Question 3
+    A riddle appears: “What walks on four legs in the morning, two in the afternoon, and three in the evening?”
 </div>
 
 <!-- =============================================================== -->
-<!-- QUESTION 4 -->
-<div class="question">
-    <strong>Question 4:</strong> Get this text starting from a class containing “hook”.
-</div>
+<!-- Question 4 -->
+<div class="question"><strong>Question 4:</strong> Find text inside an element whose class contains the word “hook”.</div>
 
-<div class="myhook-sample">
-    Answer for Question 4
-</div>
-
-<!-- =============================================================== -->
-<!-- QUESTION 5 -->
-<div class="question">
-    <strong>Question 5:</strong> Get this text via the attribute <code>data-practice</code>.
-</div>
-
-<div data-practice="demo">
-    Answer for Question 5
+<div class="story-hook-container">
+    <div class="enchanted-hook">
+        A captivating sentence hooks your attention immediately — this must be the right answer.
+    </div>
 </div>
 
 <!-- =============================================================== -->
-<!-- QUESTION 6 -->
-<div class="question">
-    <strong>Question 6:</strong> Reference the id <code>question</code>.
+<!-- Question 5 -->
+<div class="question"><strong>Question 5:</strong> Extract the text from the element with the <code>data-practice</code> attribute.</div>
+
+<div data-practice="yes">
+    This message whispers: “Practice makes progress — keep going!”
 </div>
+
+<!-- =============================================================== -->
+<!-- Question 6 -->
+<div class="question"><strong>Question 6:</strong> Reference the element with the id <code>question</code>.</div>
 
 <div id="question">
-    Answer for Question 6
+    Here lies the main question of the journey: “What are you seeking today?”
 </div>
 
 <!-- =============================================================== -->
-<!-- QUESTION 7 -->
-<div class="question">
-    <strong>Question 7:</strong> Get the last <code>div</code> inside a <code>.section</code>.
-</div>
+<!-- Question 7 -->
+<div class="question"><strong>Question 7:</strong> Inside the <code>.section</code> element, extract the *last* div.</div>
 
 <div class="section">
-    <div>First div in section</div>
-    <div>Middle div in section</div>
-    <div>Answer for Question 7 (last div)</div>
+    <div>First clue: A footprint in the sand.</div>
+    <div>Second clue: A feather on the trail.</div>
+    <div>Final clue: A map pointing to something extraordinary.</div>
 </div>
 
 <!-- =============================================================== -->
-<!-- QUESTION 8 -->
-<div class="question">
-    <strong>Question 8:</strong> Get the bullet items inside the <code>ul.results</code>.
-</div>
+<!-- Question 8 -->
+<div class="question"><strong>Question 8:</strong> Collect the bullet-point answers inside <code>ul.results</code>.</div>
 
 <ul class="results">
-    <li><span><answer>Answer 8.1</answer></span></li>
-    <li><span><answer>Answer 8.2</answer></span></li>
-    <li><span><answer>Answer 8.3</answer></span></li>
+    <li><span><answer>A shimmering gemstone glows softly.</answer></span></li>
+    <li><span><answer>A handwritten note reads: “Look closer.”</answer></span></li>
+    <li><span><answer>A small key carved with ancient symbols.</answer></span></li>
 </ul>
 
 <!-- =============================================================== -->
-<!-- QUESTION 9 -->
-<div class="question">
-    <strong>Question 9:</strong> Get this text by referencing a link in the div with id <code>fun</code>.
-</div>
+<!-- Question 9 -->
+<div class="question"><strong>Question 9:</strong> Extract the link text inside the element with id <code>fun</code>.</div>
 
 <div id="fun">
-    <a href="https://example.com">Answer for Question 9</a>
+    <a href="#">Click here to unleash a burst of joyful surprises!</a>
 </div>
 
 <hr>
 
-<p>Good luck practicing XPath!</p>
+<p>Enjoy your XPath adventure 🚀</p>
 
 </body>
 </html>
